@@ -16,6 +16,10 @@
  - Products in LRS
  - Construction of colimits
 
-## Bachelor's Thesis
+## Repository contents
 
-The PDF can be found here: https://drive.google.com/file/d/1wSCmT3GMWeBsMQdBkRJVxdAPLCtvdOGX/view?usp=sharing
+This repository contains the final thesis as a PDF.
+
+## License
+
+Unless otherwise stated, all rights remain with the author.
